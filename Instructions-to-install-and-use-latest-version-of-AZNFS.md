@@ -28,9 +28,8 @@ These first add the Microsoft official repository and then install the AZNFS pac
 
 5. sudo apt install -y aznfs 
 
-  
 
-RHEL 8 and above/CentOS: 
+## RHEL 8 and above/CentOS: 
 
 1. curl -sSL -O https://packages.microsoft.com/config/$(source /etc/os-release && echo "$ID/${VERSION_ID%%.*}")/packages-microsoft-prod.rpm 
 
@@ -66,6 +65,7 @@ Make a copy of the sample config file. For now you don't need to make any change
 
 
 # Step 3: Mount Blob NFS share using the Updated AZNFS client 
+  Replace yourstorageaccount and yourcontainer with your actual Blob NFS account and container names and also the mountpoint directory name
 
   mount -t aznfs -o vers=3,turbo yourstorageaccount.blob.core.windows.net:/yourstorageaccount/yourcontainer /mnt/folder1 
 

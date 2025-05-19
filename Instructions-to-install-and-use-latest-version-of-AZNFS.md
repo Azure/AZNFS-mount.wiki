@@ -68,8 +68,6 @@ Make a copy of the sample config file. For now you don't need to make any change
 
 Step 3: Mount Blob NFS share using the Updated AZNFS client 
 
- <<Replace yourstorageaccount and yourcontainer with your actual Blob NFS account and container names and also the mountpoint directory name >> 
-
  # mount -t aznfs -o vers=3,turbo yourstorageaccount.blob.core.windows.net:/yourstorageaccount/yourcontainer /mnt/folder1 
 
  

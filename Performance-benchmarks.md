@@ -2,7 +2,7 @@
 [Test parameters: Standard D96ds v5, File size: 100GB, Linux NFS is with nconnect =16, Linux kernel 5.x.x ; Test used: DD test]
 
 # Read Throughput
-Note: Read throughput starting 4 files parallel writes for AZNFS is constrained by VM NIC bandwidth or it can scale much higher.
+Note: Read throughput starting 4 files parallel reads for AZNFS is constrained by VM NIC bandwidth or it can scale much higher.
 ![image](https://github.com/user-attachments/assets/b20c868b-030c-4b79-95a4-d7c2588cde44)
 
 # Write Throughput

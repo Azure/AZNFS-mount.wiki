@@ -40,7 +40,7 @@ These first add the Microsoft official repository and then install the AZNFS pac
 
 Make a copy of the sample config file. For now you don't need to make any changes to the config (the default should be fine for most users), but if you need to change any config, that's where you will be changing.
  
-  cp /opt/microsoft/aznfs/data/sample-turbo-config.yaml /opt/microsoft/AZNFS/data/turbo-config.yaml 
+  cp /opt/microsoft/aznfs/data/sample-turbo-config.yaml /opt/microsoft/aznfs/data/turbo-config.yaml 
 
 
 # Step 3: Mount Blob NFS share using the Updated AZNFS client 

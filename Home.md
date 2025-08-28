@@ -17,6 +17,12 @@ Note: The VM supports higher read throughput than write throughput. For updated 
 <img width="752" height="415" alt="image" src="https://github.com/user-attachments/assets/9e1b7637-847c-49bb-8877-ab819a66ff60" />
 <img width="752" height="415" alt="image" src="https://github.com/user-attachments/assets/614715d8-8e41-4d8b-8e90-71d3809b56e2" />
 
+
+**Getting Started**
+
+Please register for the preview using this [form](https://forms.microsoft.com/r/MGBrprn6hz).
+
+Please refer the [link for instructions](https://github.com/Azure/AZNFS-mount/wiki/Instructions-to-install-and-use-latest-version-of-AZNFS) on how to install and use latest version of AZNFS. 
 For any queries or feedback, please contact us at aznfs@microsoft.com.
 
 **References:**
